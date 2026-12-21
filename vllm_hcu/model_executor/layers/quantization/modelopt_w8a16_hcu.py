@@ -148,7 +148,7 @@ class ModelOptW8A16LinearMethod(LinearMethodBase):
 class ModelOptW8A16MoEMethod(FusedMoEMethodBase):
     """MoE method for ModelOpt W8A16 (int8 weight, fp16/bf16 activation).
 
-    Uses aiter MoE backend for DCU/HCU when available.
+    Uses aiter MoE backend for HCU when available.
     """
 
     def __init__(

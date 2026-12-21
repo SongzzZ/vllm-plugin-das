@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: Apache-2.0
 """
-Fused RMSNorm + MRoPE Triton kernel for Qwen3.5-35B-A3B on Hygon DCU.
+Fused RMSNorm + MRoPE Triton kernel for Qwen3.5-35B-A3B on Hygon HCU.
 
 Model params (from config.json text_config):
   head_dim         = 256
